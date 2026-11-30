@@ -7101,10 +7101,10 @@
   },
   "last_run": {
     "fixture_id": null,
-    "virtual_now": "2026-11-29T07:29:41.039Z",
+    "virtual_now": "2026-11-30T08:26:03.315Z",
     "outcome": "error",
     "error_code": "offline",
     "retry_after_seconds": null
   },
-  "sequence": 88
+  "sequence": 89
 }
