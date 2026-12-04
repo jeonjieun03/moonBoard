@@ -7281,36 +7281,139 @@
           "type": "Feature"
         }
       }
+    },
+    {
+      "record_id": "moon-illumination-daegu-2026-12-04",
+      "signal_id": "moon-illumination-daegu",
+      "record_date": "2026-12-04",
+      "normalized_value": 22,
+      "unit": "%",
+      "first_fetched_at": "2026-12-04T01:06:44.301Z",
+      "last_fetched_at": "2026-12-04T01:06:44.301Z",
+      "reading": {
+        "signal_id": "moon-illumination-daegu",
+        "normalized_value": 22,
+        "unit": "%",
+        "source_name": "U.S. Naval Observatory — Astronomical Applications API",
+        "source_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-04&coords=35.8714,128.6014&tz=9",
+        "source_time": "2026-12-03T15:00:00.000Z",
+        "fetched_at": "2026-12-04T01:06:44.301Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2026-12-04"
+      },
+      "display": {
+        "phase_name": "Waning Crescent",
+        "moonrise": "02:36",
+        "moonset": "14:00",
+        "source_time_granularity": "day",
+        "closest_phase": {
+          "phase": "Last Quarter",
+          "date": "2026-12-01",
+          "time": "15:08"
+        },
+        "location": {
+          "label": "대구",
+          "lat": 35.8714,
+          "lon": 128.6014
+        },
+        "raw": {
+          "apiversion": "4.0.1",
+          "geometry": {
+            "coordinates": [
+              128.6014,
+              35.8714
+            ],
+            "type": "Point"
+          },
+          "properties": {
+            "data": {
+              "closestphase": {
+                "day": 1,
+                "month": 12,
+                "phase": "Last Quarter",
+                "time": "15:08",
+                "year": 2026
+              },
+              "curphase": "Waning Crescent",
+              "day": 4,
+              "day_of_week": "Friday",
+              "fracillum": "22%",
+              "isdst": false,
+              "label": null,
+              "month": 12,
+              "moondata": [
+                {
+                  "phen": "Rise",
+                  "time": "02:36"
+                },
+                {
+                  "phen": "Upper Transit",
+                  "time": "08:22"
+                },
+                {
+                  "phen": "Set",
+                  "time": "14:00"
+                }
+              ],
+              "sundata": [
+                {
+                  "phen": "Begin Civil Twilight",
+                  "time": "06:51"
+                },
+                {
+                  "phen": "Rise",
+                  "time": "07:20"
+                },
+                {
+                  "phen": "Upper Transit",
+                  "time": "12:16"
+                },
+                {
+                  "phen": "Set",
+                  "time": "17:12"
+                },
+                {
+                  "phen": "End Civil Twilight",
+                  "time": "17:40"
+                }
+              ],
+              "tz": 9,
+              "year": 2026
+            }
+          },
+          "type": "Feature"
+        }
+      }
     }
   ],
   "current_reading": {
     "signal_id": "moon-illumination-daegu",
-    "normalized_value": 31,
+    "normalized_value": 22,
     "unit": "%",
     "source_name": "U.S. Naval Observatory — Astronomical Applications API",
-    "source_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-03&coords=35.8714,128.6014&tz=9",
-    "source_time": "2026-12-02T15:00:00.000Z",
-    "fetched_at": "2026-12-02T21:38:39.857Z",
+    "source_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-04&coords=35.8714,128.6014&tz=9",
+    "source_time": "2026-12-03T15:00:00.000Z",
+    "fetched_at": "2026-12-04T01:06:44.301Z",
     "record_timezone": "Asia/Seoul",
-    "record_date": "2026-12-03"
+    "record_date": "2026-12-04"
   },
   "status": {
     "freshness": "fresh",
     "error_code": "none"
   },
-  "last_delta": 10,
+  "last_delta": 9,
   "last_comparison": {
     "state": "comparable",
     "direction": "decrease",
-    "magnitude": 10,
+    "magnitude": 9,
     "unit": "%"
   },
   "last_run": {
     "fixture_id": null,
-    "virtual_now": "2026-12-02T21:38:39.857Z",
+    "virtual_now": "2026-12-04T01:06:44.301Z",
     "outcome": "success",
     "error_code": "none",
     "retry_after_seconds": null
   },
-  "sequence": 91
+  "sequence": 92
 }
