@@ -8319,7 +8319,7 @@
       "normalized_value": 39,
       "unit": "%",
       "first_fetched_at": "2026-12-15T19:33:24.081Z",
-      "last_fetched_at": "2026-12-15T19:33:24.081Z",
+      "last_fetched_at": "2026-12-16T11:45:02.792Z",
       "reading": {
         "signal_id": "moon-illumination-daegu",
         "normalized_value": 39,
@@ -8327,7 +8327,7 @@
         "source_name": "U.S. Naval Observatory — Astronomical Applications API",
         "source_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-16&coords=35.8714,128.6014&tz=9",
         "source_time": "2026-12-15T15:00:00.000Z",
-        "fetched_at": "2026-12-15T19:33:24.081Z",
+        "fetched_at": "2026-12-16T11:45:02.792Z",
         "record_timezone": "Asia/Seoul",
         "record_date": "2026-12-16"
       },
@@ -8423,7 +8423,7 @@
     "source_name": "U.S. Naval Observatory — Astronomical Applications API",
     "source_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2026-12-16&coords=35.8714,128.6014&tz=9",
     "source_time": "2026-12-15T15:00:00.000Z",
-    "fetched_at": "2026-12-15T19:33:24.081Z",
+    "fetched_at": "2026-12-16T11:45:02.792Z",
     "record_timezone": "Asia/Seoul",
     "record_date": "2026-12-16"
   },
@@ -8440,10 +8440,10 @@
   },
   "last_run": {
     "fixture_id": null,
-    "virtual_now": "2026-12-15T19:33:24.081Z",
+    "virtual_now": "2026-12-16T11:45:02.792Z",
     "outcome": "success",
     "error_code": "none",
     "retry_after_seconds": null
   },
-  "sequence": 103
+  "sequence": 104
 }
