@@ -10050,18 +10050,121 @@
           "type": "Feature"
         }
       }
+    },
+    {
+      "record_id": "moon-illumination-daegu-2027-01-02",
+      "signal_id": "moon-illumination-daegu",
+      "record_date": "2027-01-02",
+      "normalized_value": 27,
+      "unit": "%",
+      "first_fetched_at": "2027-01-02T06:21:27.652Z",
+      "last_fetched_at": "2027-01-02T06:21:27.652Z",
+      "reading": {
+        "signal_id": "moon-illumination-daegu",
+        "normalized_value": 27,
+        "unit": "%",
+        "source_name": "U.S. Naval Observatory — Astronomical Applications API",
+        "source_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-02&coords=35.8714,128.6014&tz=9",
+        "source_time": "2027-01-01T15:00:00.000Z",
+        "fetched_at": "2027-01-02T06:21:27.652Z",
+        "record_timezone": "Asia/Seoul",
+        "record_date": "2027-01-02"
+      },
+      "display": {
+        "phase_name": "Waning Crescent",
+        "moonrise": "02:33",
+        "moonset": "13:00",
+        "source_time_granularity": "day",
+        "closest_phase": {
+          "phase": "Last Quarter",
+          "date": "2026-12-31",
+          "time": "03:59"
+        },
+        "location": {
+          "label": "대구",
+          "lat": 35.8714,
+          "lon": 128.6014
+        },
+        "raw": {
+          "apiversion": "4.0.1",
+          "geometry": {
+            "coordinates": [
+              128.6014,
+              35.8714
+            ],
+            "type": "Point"
+          },
+          "properties": {
+            "data": {
+              "closestphase": {
+                "day": 31,
+                "month": 12,
+                "phase": "Last Quarter",
+                "time": "03:59",
+                "year": 2026
+              },
+              "curphase": "Waning Crescent",
+              "day": 2,
+              "day_of_week": "Saturday",
+              "fracillum": "27%",
+              "isdst": false,
+              "label": null,
+              "month": 1,
+              "moondata": [
+                {
+                  "phen": "Rise",
+                  "time": "02:33"
+                },
+                {
+                  "phen": "Upper Transit",
+                  "time": "07:50"
+                },
+                {
+                  "phen": "Set",
+                  "time": "13:00"
+                }
+              ],
+              "sundata": [
+                {
+                  "phen": "Begin Civil Twilight",
+                  "time": "07:08"
+                },
+                {
+                  "phen": "Rise",
+                  "time": "07:36"
+                },
+                {
+                  "phen": "Upper Transit",
+                  "time": "12:29"
+                },
+                {
+                  "phen": "Set",
+                  "time": "17:23"
+                },
+                {
+                  "phen": "End Civil Twilight",
+                  "time": "17:51"
+                }
+              ],
+              "tz": 9,
+              "year": 2027
+            }
+          },
+          "type": "Feature"
+        }
+      }
     }
   ],
   "current_reading": {
     "signal_id": "moon-illumination-daegu",
-    "normalized_value": 37,
+    "normalized_value": 27,
     "unit": "%",
     "source_name": "U.S. Naval Observatory — Astronomical Applications API",
-    "source_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-01&coords=35.8714,128.6014&tz=9",
-    "source_time": "2026-12-31T15:00:00.000Z",
-    "fetched_at": "2027-01-01T06:57:23.081Z",
+    "source_url": "https://aa.usno.navy.mil/api/rstt/oneday?date=2027-01-02&coords=35.8714,128.6014&tz=9",
+    "source_time": "2027-01-01T15:00:00.000Z",
+    "fetched_at": "2027-01-02T06:21:27.652Z",
     "record_timezone": "Asia/Seoul",
-    "record_date": "2027-01-01"
+    "record_date": "2027-01-02"
   },
   "status": {
     "freshness": "fresh",
@@ -10076,10 +10179,10 @@
   },
   "last_run": {
     "fixture_id": null,
-    "virtual_now": "2027-01-01T06:57:23.081Z",
+    "virtual_now": "2027-01-02T06:21:27.652Z",
     "outcome": "success",
     "error_code": "none",
     "retry_after_seconds": null
   },
-  "sequence": 120
+  "sequence": 121
 }
